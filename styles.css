@@ -91,7 +91,7 @@ gap: 16px;
 .frame .vector-card{
     text-align: center;
     
-    border-radius: 12px;
+    border-radius: 8px;
 }
 .vector-card{
     background-color: white;
@@ -102,6 +102,7 @@ gap: 16px;
     height: 300px;
     margin: 0 auto;
     box-shadow: 5px 2px 3px;
+    
 }
 .vector-card-png{
     display: flex;
@@ -119,4 +120,36 @@ gap: 16px;
     font-size: 24px;
     font-weight: 600;
     gap: 16px;
+}
+
+.knowledge {
+    padding: 120px;
+display: flex;
+gap: 60px;
+}
+.knowledge .img{
+    border-radius: 12px;
+}
+.knowledge .decored{
+    text-align: left;
+    padding: 102px;
+}
+.knowledge .decored h2{
+    font-size: 16px;
+    font-weight: 500;
+    color: #30B868;
+    
+}
+.knowledge .decored h1{
+    font-size: 48px;
+    font-weight: 700;
+}
+.knowledge .decored p{
+font-size: 16px;
+font-weight: 400;
+color: #627382;
+}
+.decored .check{
+    display: flex;
+    column-gap: 16px;
 }
