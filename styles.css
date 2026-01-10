@@ -126,6 +126,7 @@ gap: 16px;
     padding: 120px;
 display: flex;
 gap: 60px;
+margin: 0 auto;
 }
 .knowledge .img{
     border-radius: 12px;
@@ -152,4 +153,45 @@ color: #627382;
 .decored .check{
     display: flex;
     column-gap: 16px;
+}
+#middle{
+
+    
+    text-align: center;
+    background-color: #F7F6F2;
+    padding: 100px 50px;
+ margin: 0 auto;
+    border-radius: 12px;
+    width: 1360px;
+    height: 284px;
+}
+#middle h1{
+    font-size: 40px;
+    font-weight: 700;
+    font-style: bold;
+    padding: 5px;
+}
+#middle p{
+    font-size: 16px;
+    font-weight: 400;
+    padding: 5px 0;
+}
+.footer{
+    background: var(--Style, rgba(0, 25, 49, 1));
+    display: flex;
+    justify-content: space-between;
+    
+    padding: 120px 120px 30px 120px;
+    margin: 0 auto;
+}
+.footer p{
+    color: white;
+}
+
+.last-part{
+     background: var(--Style, rgba(0, 25, 49, 1));
+     color: white;
+     justify-content: center;
+     text-align: center;
+
 }
