@@ -16,6 +16,7 @@
     gap: 32px;
     align-items: center;
     text-decoration: none;
+    color: #000000;
 }
 .menu a{
     text-decoration: none;
@@ -28,7 +29,46 @@
     font-size: 16px;
     font-weight: 400;
     color: white;
+    
+
 }
 header{
-    background-color: rgb(122, 28, 28);
+    background-color: white
+}
+     
+
+
+
+
+
+#image{
+background-image: url(assets/hero-bg.png);
+height: 660px;
+background-repeat: no-repeat;
+background-size: cover;
+text-align:  center;
+padding: 0 auto;
+padding: 115px 120px 179px 120px;
+gap: 16px;
+}
+.hppp{
+    display: flex;
+    padding: 120px;
+    max-width: 1360px;
+}
+.by{
+    padding: 102px 0 102px 60px;
+    gap: 16px;
+}
+#hg{
+    font-style: bold;
+    font-size: 48px;
+    font-weight: 700;
+    width: 700px;
+    height: 116px;
+}
+.gss{
+    color: #30B868;
+    font-size: 16px;
+    font-style: 400;
 }
